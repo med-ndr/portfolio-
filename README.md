@@ -1,4 +1,4 @@
-# Mohamed | Personal Portfolio
+#  Personal Portfolio
 
 A personal portfolio website built with **HTML5** and **CSS3**, designed to introduce myself, showcase my projects, and provide a simple way to get in touch.
 
