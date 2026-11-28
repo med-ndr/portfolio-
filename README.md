@@ -60,9 +60,7 @@ You can personalize the portfolio by editing:
 - `styles.css` to customize colors, typography, layout, and styling.
 - The `imag/` and `svg/` folders to replace images and icons.
 
-## Author
 
-**Mohamed El Karkri**
 
 - GitHub: [@med-ndr](https://github.com/med-ndr)
 
